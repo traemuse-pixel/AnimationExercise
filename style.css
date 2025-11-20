@@ -1,0 +1,63 @@
+div {
+  border: 10px solid darkcyan;
+  margin: 10px;
+  width: 150px;
+  height: 150px;
+}
+
+#red {
+  background-color: red;
+}
+
+#green {
+  background-color: green;
+}
+
+#blue {
+  background-color: blue;
+}
+
+#orange {
+  background-color: orange;
+}
+
+#purple {
+  background-color: purple;
+}
+
+#brown {
+  background-color: brown;
+}
+
+/* START BELOW THIS LINE */
+
+#red{
+    transition-property: width;
+    transition-duration: 3s;
+}
+#red:hover{
+  width: 300px;
+}
+#green{
+  transition: background-color;
+}
+#green{
+  transition-property: rotate;
+  transition-duration: 2s;
+  transition-delay: 1s;
+}
+#green:hover{
+  background-color: yellow;
+  rotate: 360deg;
+}
+@keyframes expand{
+  0% { width: 150px;
+  }
+  50% {width: 450px;
+  }
+  100%{width: 150px;}
+}
+#blue{
+  animation-name:expand;
+  animation-duration: 8s;
+}
